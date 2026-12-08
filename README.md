@@ -4,6 +4,10 @@ This repository accompanies a research study on forecasting and potentially miti
 
 The computational framework employs a weighted soft-voting ensemble comprising AdaBoost, Random Forest, and LightGBM to model the seismic response associated with wastewater disposal operations in Quinton, Oklahoma.
 
+## Viewing the Code and Results
+
+The complete computational workflow, along with the generated figures and model evaluation results, can be viewed directly in the [Jupyter notebook](./Quinton_reproducibility.ipynb). The notebook includes saved outputs, allowing readers to explore the methodology and results without executing the code or accessing the original dataset.
+
 ## Repository Contents
 
 | File | Description |
